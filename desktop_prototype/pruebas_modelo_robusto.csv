@@ -1,0 +1,23 @@
+timestamp,test_name,model,threshold,source,frames,p_real_mean,p_real_min,p_real_max,verdict,stability,cos_mean,id_verdict,df_ms_mean,id_ms_mean,fps_mean
+2026-12-01 21:45:55,AB_Webcam_Base_1,mobilenetv3large_fp16.tflite,0.2945,Webcam,150,0.9851,0.9797,0.9874,REAL,Estable,0.6325,MATCH,5.38,6.24,107.2
+2026-12-01 21:47:50,AB_Webcam_Robusto_1,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,152,0.9618,0.9234,0.9847,REAL,Estable,0.5536,MATCH,4.99,6.49,116.1
+2026-12-01 21:55:50,AB_Fake_Test_Base,mobilenetv3large_fp16.tflite,0.2945,001_870.mp4,451,0.0067,0.0033,0.0129,FAKE,Estable,0.2564,NO MATCH,3.04,4.71,134.2
+2026-12-01 21:56:23,AB_Fake_Test_Robusto,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,001_870.mp4,451,0.0192,0.0126,0.0333,FAKE,Estable,0.2564,NO MATCH,3.09,5.08,133.7
+2026-12-01 22:02:35,AB_Fake_1_Base,mobilenetv3large_fp16.tflite,0.2945,Fake_1.mp4,443,0.527,0.0365,0.9677,REAL,Oscilante (77% REAL),0.1563,NO MATCH,3.42,5.21,138.6
+2026-12-01 22:03:23,AB_Fake_1_Robusto,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Fake_1.mp4,443,0.4203,0.0284,0.901,REAL,Oscilante (57% REAL),0.1563,NO MATCH,3.6,5.42,135.1
+2026-12-01 22:16:11,AB_Celeb1_Base,mobilenetv3large_fp16.tflite,0.2945,celeb_fake1.mp4,311,0.88,0.5341,0.9796,REAL,Estable,0.2108,NO MATCH,3.15,4.52,146.7
+2026-12-01 22:16:55,AB_Celeb1_Robusto,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,celeb_fake1.mp4,311,0.2679,0.0438,0.7386,FAKE,Oscilante (19% REAL),0.2108,NO MATCH,2.84,4.66,161.1
+2026-12-01 22:28:33,AB_Celeb2_Base_1,mobilenetv3large_fp16.tflite,0.2945,celeb_fake2.mp4,294,0.4277,0.0438,0.9439,REAL,Oscilante (60% REAL),0.108,NO MATCH,3.17,4.61,142.6
+2026-12-01 22:29:18,AB_Celeb2_Robusto_1,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,celeb_fake2.mp4,294,0.443,0.0877,0.954,FAKE,Oscilante (49% REAL),0.108,NO MATCH,2.88,5.12,159.3
+2026-12-01 22:34:28,AB_Fake_2_Base,mobilenetv3large_fp16.tflite,0.2945,Fake_2.mp4,441,0.8666,0.3944,0.9905,REAL,Estable,0.2203,NO MATCH,3.41,4.49,146.1
+2026-12-01 22:36:29,AB_Fake2_Robusto,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Fake_2.mp4,441,0.9052,0.6557,0.9903,REAL,Estable,0.2203,NO MATCH,3.53,4.64,143.4
+2026-12-01 22:39:27,AB_Web_Base_1,mobilenetv3large_fp16.tflite,0.2945,Webcam,149,0.9727,0.9647,0.9779,REAL,Estable,0.4591,MATCH,5.74,7.14,87.1
+2026-12-01 22:39:39,AB_Web_Base_2,mobilenetv3large_fp16.tflite,0.2945,Webcam,150,0.9738,0.9614,0.9806,REAL,Estable,0.2057,NO MATCH,5.53,5.82,90.6
+2026-12-01 22:39:51,AB_Web_Base_3,mobilenetv3large_fp16.tflite,0.2945,Webcam,152,0.9767,0.9596,0.9899,REAL,Estable,0.299,MATCH,5.55,6.62,91.5
+2026-12-01 22:40:44,AB_Web_Base_4,mobilenetv3large_fp16.tflite,0.2945,Webcam,150,0.8707,0.5967,0.9791,REAL,Estable,0.2195,NO MATCH,6.0,6.17,85.9
+2026-12-01 22:41:37,AB_Web_Base_5,mobilenetv3large_fp16.tflite,0.2945,Webcam,143,0.4334,0.0388,0.7811,REAL,Oscilante (70% REAL),0.1786,NO MATCH,5.35,6.56,117.1
+2026-12-01 22:43:52,AB_Web_Robusto_1,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,151,0.9763,0.9675,0.9839,REAL,Estable,0.4742,MATCH,5.52,6.32,89.5
+2026-12-01 22:44:00,AB_Web_Robusto_2,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,150,0.9567,0.9157,0.9804,REAL,Estable,0.1829,NO MATCH,5.37,6.42,92.2
+2026-12-01 22:44:18,AB_Web_Robusto_3,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,150,0.965,0.9491,0.9833,REAL,Estable,0.2758,NO MATCH,5.63,6.11,88.4
+2026-12-01 22:44:48,AB_Web_Robusto_4,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,150,0.3148,0.1372,0.5604,FAKE,Oscilante (23% REAL),0.2203,NO MATCH,6.18,5.58,83.5
+2026-12-01 22:45:04,AB_Web_Robusto_5,mobilenetv3large_robust_sbi_fp16.tflite,0.3795,Webcam,151,0.8129,0.5568,0.9279,REAL,Estable,0.2243,NO MATCH,6.4,5.89,82.2

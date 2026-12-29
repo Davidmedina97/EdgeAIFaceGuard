@@ -1,0 +1,36 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+conda/
+.ipynb_checkpoints/
+
+# Datasets, videos & large binary artifacts (license + size)
+data/*
+!data/README.md
+*.zip
+*.tar.gz
+*.mp4
+*.avi
+*.mov
+*.npy
+*.h5
+*.keras
+*.tflite
+*.apk
+*.aab
+
+# Android Studio / Gradle
+android_app/.gradle/
+android_app/build/
+android_app/app/build/
+android_app/local.properties
+android_app/.idea/
+*.iml
+captures/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
