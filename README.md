@@ -54,7 +54,7 @@ Models were evaluated on a deterministic degraded benchmark (`0.75×` downscale 
 | **Robust SBI (`τ = 0.3795`)** | **Degraded (Video)** | **87.46%** | **0.9478** | **12.20%** | **88.51%** | **0.8763** | **17 / 148** |
 
 <p align="center">
-  <img src="assets/fig5_cm_base_vs_robust_degraded (1).png" alt="Confusion matrices Base vs Robust SBI on degraded video" width="90%">
+  <img src="assets/fig5_cm_base_vs_robust_degraded_video (1).png" alt="Confusion matrices Base vs Robust SBI on degraded video" width="90%">
 </p>
 
 ### 3. Pattern Recognition Latent-Space Audit (Phase 2, `n = 2,839` Frames)
@@ -80,14 +80,9 @@ Stripping the sigmoid head to inspect raw 960D/1,280D GAP embeddings confirmed w
 <sub>*Includes initial camera movement; steady framing scored `cos = 0.10`. †Detected as `FAKE` in direct `.mp4` evaluation (`p_real = 0.2679`, on-device min `0.1742`); close-range LCD moiré raised the 5s mean. Two additional full-frame generative TikTok clips were outside the Identity-Swap training domain and were still blocked by the ID branch (`cos ≤ 0.2127`).</sub>
 
 <p align="center">
-  <img src="assets/fake.jpeg" alt="Samsung Galaxy A54 Live Demo" width="85%">
+  <img src="assets/demo_galaxy_AS54.jpeg" alt="Samsung Galaxy A54 Live Demo" width="85%">
 </p>
-<p align="center">
-  <img src="assets/real.jpeg" alt="Samsung Galaxy A54 Live Demo" width="85%">
-</p>
-<p align="center">
-  <img src="assets/impostor.jpeg" alt="Samsung Galaxy A54 Live Demo" width="85%">
-</p>
+
 
 ## Key Training & Mobile Implementation Choices
 
